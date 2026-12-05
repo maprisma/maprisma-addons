@@ -4,7 +4,7 @@
     {
       "id": "agent-agy",
       "name": "Antigravity CLI",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -32,18 +32,18 @@
         ]
       },
       "homepage": "https://antigravity.google",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "agy"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-agy-2.2.6/agent-agy-2.2.6.zip",
-      "size": 4584,
-      "sha256": "ae379cfc087006ebc77c6821b05592f32be1e0299dc2154e8223a9a92fab1058"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-agy-2.2.7/agent-agy-2.2.7.zip",
+      "size": 4585,
+      "sha256": "aa6e50950bc0ee85406a29a9eb20d23a634eb2b29a40cb93baca89516f059ccc"
     },
     {
       "id": "agent-bionic",
       "name": "LM Studio Bionic",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -69,18 +69,18 @@
         ]
       },
       "homepage": "https://lmstudio.ai",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "bionic"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-bionic-2.2.6/agent-bionic-2.2.6.zip",
-      "size": 1847,
-      "sha256": "8c842354597dfb0bbd9caf46040090c779e16bc1ec840450fd6ef86966482e82"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-bionic-2.2.7/agent-bionic-2.2.7.zip",
+      "size": 1849,
+      "sha256": "a8b5a8f7e20e2079531acd1c2e7474a20a259eea5d755da2450bbccd40da1fa9"
     },
     {
       "id": "agent-claude",
       "name": "Claude Code",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -107,18 +107,18 @@
         ]
       },
       "homepage": "https://github.com/anthropics/claude-code",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "claude"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-claude-2.2.6/agent-claude-2.2.6.zip",
-      "size": 5274,
-      "sha256": "c57acaa810d87ef4943f5ac0dd4a0e0a6f4ff0ce42023533c79d991e91897105"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-claude-2.2.7/agent-claude-2.2.7.zip",
+      "size": 5272,
+      "sha256": "195327cba4753a8b3199326be00b7a0cd13809e8b8ca650b5de53b14df433713"
     },
     {
       "id": "agent-codex",
       "name": "Codex",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -143,18 +143,18 @@
         ]
       },
       "homepage": "https://github.com/openai/codex",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "codex"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-codex-2.2.6/agent-codex-2.2.6.zip",
-      "size": 4469,
-      "sha256": "223362fde8727bf59e77e9971c349b98aed36239524bc61d437daf284c0b1a12"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-codex-2.2.7/agent-codex-2.2.7.zip",
+      "size": 4468,
+      "sha256": "ac06508afbb45b6c0fad8a27766d3092f68df0e310267ed7147560e1b16d3a77"
     },
     {
       "id": "agent-copilot",
       "name": "GitHub Copilot",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -179,18 +179,18 @@
         ]
       },
       "homepage": "https://github.com/github/copilot-cli",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "copilot"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-copilot-2.2.6/agent-copilot-2.2.6.zip",
-      "size": 3812,
-      "sha256": "66f2a2e74c37e8954ebb9e4615e5c28587083354c45c3bded3cdad1f97e2122a"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-copilot-2.2.7/agent-copilot-2.2.7.zip",
+      "size": 3814,
+      "sha256": "ceb352a294fd53c4515dc483fe1baab420df089bc66862eb5991e7b78f1d40e7"
     },
     {
       "id": "agent-crush",
       "name": "Crush",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -216,18 +216,18 @@
         ]
       },
       "homepage": "https://github.com/charmbracelet/crush",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "crush"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-crush-2.2.6/agent-crush-2.2.6.zip",
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-crush-2.2.7/agent-crush-2.2.7.zip",
       "size": 2276,
-      "sha256": "c6e6d6f5a2bf649a55dd38f20f03afa85851b6954e695a8228256adf3824ca9e"
+      "sha256": "1df6ff59b5bd9dc8978609633d019ec8fa6420aa61d96766b69b9d553a57d7d8"
     },
     {
       "id": "agent-cursor-agent",
       "name": "Cursor CLI",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -253,18 +253,18 @@
         ]
       },
       "homepage": "https://cursor.com/cli",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "cursor-agent"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-cursor-agent-2.2.6/agent-cursor-agent-2.2.6.zip",
-      "size": 3310,
-      "sha256": "b71ac9d03a0604b4da6b6d55419e596ae73bd6c2c3a6a122bf7eee8278b54c62"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-cursor-agent-2.2.7/agent-cursor-agent-2.2.7.zip",
+      "size": 3308,
+      "sha256": "63366f05642c017420357b3c339b90da186e362ebbbce8d17dfaf3a029a4b98d"
     },
     {
       "id": "agent-dsh",
       "name": "DeepSeek Harness",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -290,18 +290,18 @@
         ]
       },
       "homepage": "https://www.npmjs.com/package/@deepseek-ai/dsh",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "dsh"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-dsh-2.2.6/agent-dsh-2.2.6.zip",
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-dsh-2.2.7/agent-dsh-2.2.7.zip",
       "size": 2513,
-      "sha256": "46ed4338d5028d7fe2a3df5093f708cc298c984df4f6615f1ebb938acb850c5f"
+      "sha256": "90d9998fe7a0fdaa9da9a700a4c342d252a310155addec0bb431317721cefec2"
     },
     {
       "id": "agent-gemini",
       "name": "Gemini CLI",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -326,18 +326,18 @@
         ]
       },
       "homepage": "https://github.com/google-gemini/gemini-cli",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "gemini"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-gemini-2.2.6/agent-gemini-2.2.6.zip",
-      "size": 2851,
-      "sha256": "be67dd254aff99fa1aed2e8e297da9c3e46438d895b1faf80e288540350c67fb"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-gemini-2.2.7/agent-gemini-2.2.7.zip",
+      "size": 2848,
+      "sha256": "d6e12cedf62826ccbc95325cb87961cb3c2ac32d76c4fa4d8410b0619dca9a3e"
     },
     {
       "id": "agent-goose",
       "name": "Goose",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -363,18 +363,18 @@
         ]
       },
       "homepage": "https://github.com/aaif-goose/goose",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "goose"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-goose-2.2.6/agent-goose-2.2.6.zip",
-      "size": 3463,
-      "sha256": "f89ee9218f552373bdc4b1b68d43b0844a3db67b8365f8270670638ea1647332"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-goose-2.2.7/agent-goose-2.2.7.zip",
+      "size": 3462,
+      "sha256": "bb52abd4cc6939696e2631bec1d2edece60682a396b29a9923fb6eebfb5807ef"
     },
     {
       "id": "agent-grok",
       "name": "Grok",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -399,18 +399,18 @@
         ]
       },
       "homepage": "https://www.npmjs.com/package/@xai-official/grok",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "grok"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-grok-2.2.6/agent-grok-2.2.6.zip",
-      "size": 2237,
-      "sha256": "ab84462880faabca115f979a290425335006591366e61554edb42a83e5028db6"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-grok-2.2.7/agent-grok-2.2.7.zip",
+      "size": 2241,
+      "sha256": "3580d615728b35495c63d9925fda45bf795c39946e4201af33fe320ef24014a0"
     },
     {
       "id": "agent-hermes",
       "name": "Hermes",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -435,18 +435,18 @@
         ]
       },
       "homepage": "https://github.com/NousResearch/hermes-agent",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "hermes"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-hermes-2.2.6/agent-hermes-2.2.6.zip",
-      "size": 3315,
-      "sha256": "7172a74f725b648c4fa1d330db3990e4909d5d31d19cdbb94a3aafe35fe8ef76"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-hermes-2.2.7/agent-hermes-2.2.7.zip",
+      "size": 3318,
+      "sha256": "ab3bddd41dba5efa9e1d55276a7afd254bbfc0d5430ae3a440f336e977f2f0d2"
     },
     {
       "id": "agent-muse",
       "name": "Muse Code",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -471,18 +471,18 @@
         ]
       },
       "homepage": "",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "muse"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-muse-2.2.6/agent-muse-2.2.6.zip",
-      "size": 1774,
-      "sha256": "35f5a09e5628918b6212d9b14ebcde391a24f9e0efb2c0c8c555a3386972e153"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-muse-2.2.7/agent-muse-2.2.7.zip",
+      "size": 1775,
+      "sha256": "c826baa60830bdfd370c55e0d5cb0ceae1a4b6936096e04f9b0be495592c7f33"
     },
     {
       "id": "agent-omp",
       "name": "Oh My Pi",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -507,18 +507,18 @@
         ]
       },
       "homepage": "https://github.com/can1357/oh-my-pi",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "omp"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-omp-2.2.6/agent-omp-2.2.6.zip",
-      "size": 2511,
-      "sha256": "f2a35cfca4f1811d06ffe793494334e63e2cc2840c2ddf54fefbbdfae5b47837"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-omp-2.2.7/agent-omp-2.2.7.zip",
+      "size": 2508,
+      "sha256": "56e486bf0429b32df62597c9691aa41aa6e969de7199bf4e523459b9ef8b4d24"
     },
     {
       "id": "agent-openclaw",
       "name": "OpenClaw",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -543,18 +543,18 @@
         ]
       },
       "homepage": "https://github.com/openclaw/openclaw",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "openclaw"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-openclaw-2.2.6/agent-openclaw-2.2.6.zip",
-      "size": 2461,
-      "sha256": "cfafa1e08806bdebcd47c52a87c47d5656b2a9dea1f1c43b8cf5b570691f26bb"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-openclaw-2.2.7/agent-openclaw-2.2.7.zip",
+      "size": 2462,
+      "sha256": "f48c249f8754a3370febb78aaa02cfbcdbf0b9c36ab14775dc035ba0f7c5c953"
     },
     {
       "id": "agent-opencode",
       "name": "OpenCode",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -580,18 +580,18 @@
         ]
       },
       "homepage": "https://opencode.ai",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "opencode"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-opencode-2.2.6/agent-opencode-2.2.6.zip",
-      "size": 2673,
-      "sha256": "8414f4386d10411b2f3f77779564372723a5e1d084c1e603adeb9048716c2e7d"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-opencode-2.2.7/agent-opencode-2.2.7.zip",
+      "size": 2674,
+      "sha256": "fc089615ba908e4c190173ad45bd3820bc12366b37bc2240d6d9beace10e174d"
     },
     {
       "id": "agent-pi",
       "name": "Pi",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "agent",
       "icon": "system-users-symbolic",
@@ -616,18 +616,18 @@
         ]
       },
       "homepage": "https://github.com/badlogic/pi-mono",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "pi"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-pi-2.2.6/agent-pi-2.2.6.zip",
-      "size": 3564,
-      "sha256": "f2481ba7bcd9d5bd799a506d14b748e51b4598c1f279ef4bac7fdd096b6e6260"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/agent-pi-2.2.7/agent-pi-2.2.7.zip",
+      "size": 3569,
+      "sha256": "5f2793142bb5b12a7c19019ff786524b046e77a80d4788b87c7703c57f4c581a"
     },
     {
       "id": "llm-jan",
       "name": "Jan",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "provider",
       "icon": "network-server-symbolic",
@@ -649,18 +649,18 @@
         "paths": []
       },
       "homepage": "https://jan.ai",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "jan"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-jan-2.2.6/llm-jan-2.2.6.zip",
-      "size": 1036,
-      "sha256": "008fc713414a7726f5ece9390d79c3855c8b65bc5748015e47d1bbc628fd64ad"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-jan-2.2.7/llm-jan-2.2.7.zip",
+      "size": 1033,
+      "sha256": "97a0e88c5332056e7c0dc4630ced658d4013cfa99b56b0539c1745b5dc694ad8"
     },
     {
       "id": "llm-koboldcpp",
       "name": "KoboldCpp",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "provider",
       "icon": "network-server-symbolic",
@@ -683,18 +683,18 @@
         ]
       },
       "homepage": "https://github.com/LostRuins/koboldcpp",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "koboldcpp"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-koboldcpp-2.2.6/llm-koboldcpp-2.2.6.zip",
-      "size": 1094,
-      "sha256": "7c120c08225a93d614fb504fa342f34e3d6f7900cf6503d3b7af5a04d2d5f5cf"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-koboldcpp-2.2.7/llm-koboldcpp-2.2.7.zip",
+      "size": 1089,
+      "sha256": "1e57fdffb217c4ef8eb934ff586126609cc38b454f77d50f4833980b1077ca69"
     },
     {
       "id": "llm-llamacpp",
       "name": "llama.cpp",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "provider",
       "icon": "network-server-symbolic",
@@ -717,18 +717,18 @@
         ]
       },
       "homepage": "https://github.com/ggml-org/llama.cpp",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "llamacpp"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-llamacpp-2.2.6/llm-llamacpp-2.2.6.zip",
-      "size": 1093,
-      "sha256": "6e0607692a6db0391530aba17f4f2fe6de4aa56486011e680ec7096ec7fbdb90"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-llamacpp-2.2.7/llm-llamacpp-2.2.7.zip",
+      "size": 1090,
+      "sha256": "b96be3c98050f8c17c05b2c7541aad68b5ef774113f6b1127cb9cd748ec5e947"
     },
     {
       "id": "llm-lmstudio",
       "name": "LM Studio",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "provider",
       "icon": "network-server-symbolic",
@@ -751,18 +751,18 @@
         ]
       },
       "homepage": "https://lmstudio.ai",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "lmstudio"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-lmstudio-2.2.6/llm-lmstudio-2.2.6.zip",
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-lmstudio-2.2.7/llm-lmstudio-2.2.7.zip",
       "size": 1074,
-      "sha256": "23a821284860ef2931c9f47a5468c34debc0a30b785c8805ed2240d5d55b177e"
+      "sha256": "965a70d9d54dfef8eae80c5f8071b2f6b7dc3202b4cf15a3c91a2b758365f675"
     },
     {
       "id": "llm-ollama",
       "name": "Ollama",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "provider",
       "icon": "network-server-symbolic",
@@ -785,18 +785,18 @@
         ]
       },
       "homepage": "https://ollama.com",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "ollama"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-ollama-2.2.6/llm-ollama-2.2.6.zip",
-      "size": 1057,
-      "sha256": "25fd138926a5f94dfe005c7444267d85397ab2b2e8420c12319c997ea2f49a95"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-ollama-2.2.7/llm-ollama-2.2.7.zip",
+      "size": 1056,
+      "sha256": "4bf063c61f9d39ccc5856e7e283f3b7871f03912aa6db9ffa1bfa92cd3cd93db"
     },
     {
       "id": "llm-strata",
       "name": "Strata",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "provider",
       "icon": "network-server-symbolic",
@@ -819,18 +819,18 @@
         ]
       },
       "homepage": "https://github.com/Niko1221/Strata",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "strata"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-strata-2.2.6/llm-strata-2.2.6.zip",
-      "size": 1094,
-      "sha256": "df490828cdb2899576fda1173339ed37f63c8d870e32b677def24e2395643cf7"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-strata-2.2.7/llm-strata-2.2.7.zip",
+      "size": 1097,
+      "sha256": "976480f3349466f89ab012a427f0a08132bd0658ffab30948d5f8e559b16bd9d"
     },
     {
       "id": "llm-vllm",
       "name": "vLLM",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "provider",
       "icon": "network-server-symbolic",
@@ -853,18 +853,18 @@
         ]
       },
       "homepage": "https://docs.vllm.ai",
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "vllm"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-vllm-2.2.6/llm-vllm-2.2.6.zip",
-      "size": 1053,
-      "sha256": "a8717065cd32bf96349bd878619be834f815a332c60933a4bf2e80f29cefb6ad"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/llm-vllm-2.2.7/llm-vllm-2.2.7.zip",
+      "size": 1047,
+      "sha256": "3324bb0b652e64718f26129692030356e08d2e6eb9a55d580d220d19aa3273b5"
     },
     {
       "id": "providers-online",
       "name": "Online providers",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "api": 1,
       "kind": "provider",
       "icon": "network-workgroup-symbolic",
@@ -877,7 +877,7 @@
       "reads": [
         "Nothing of its own: the agent settings the agent add-ons read"
       ],
-      "needs": "maprisma >= 2.2.6",
+      "needs": "maprisma >= 2.2.7",
       "provides": [
         "anthropic",
         "openai",
@@ -897,9 +897,9 @@
         "opencode-zen",
         "zai"
       ],
-      "url": "https://github.com/maprisma/maprisma-addons/releases/download/providers-online-2.2.6/providers-online-2.2.6.zip",
-      "size": 1177,
-      "sha256": "b4de15f606ae92b6efee1dd3539abefb02c694923d7f0aba39ce6026d24dc7ac"
+      "url": "https://github.com/maprisma/maprisma-addons/releases/download/providers-online-2.2.7/providers-online-2.2.7.zip",
+      "size": 1178,
+      "sha256": "e1db075186103822b3c77d318e0805a89c8ae8027eddd0e0bf11983f0740f9a9"
     }
   ]
 }
